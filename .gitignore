@@ -99,3 +99,9 @@ yarn-error.log
 *.secret
 *.key
 *.pem
+
+
+
+
+# ignore local database config
+sfa-env/src/main/resources/sfa-infra.properties
