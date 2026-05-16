@@ -1,0 +1,101 @@
+# ============================
+#  OS
+# ============================
+.DS_Store
+Thumbs.db
+
+# ============================
+#  VSCode
+# ============================
+.vscode/
+.history/
+*.code-workspace
+
+# ============================
+#  Java / Maven
+# ============================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties
+
+# Maven local build logs
+mvnw
+mvnw.cmd
+
+# ============================
+#  Terasoluna multi-web modules
+# ============================
+sfa-env/target/
+sfa-domain/target/
+sfa-infra/target/
+sfa-web/target/
+
+# ============================
+#  Spring / MyBatis
+# ============================
+*.log
+*.tmp
+*.bak
+*.out
+
+# MyBatis generator (如果你以后用到)
+mbg-output/
+
+# ============================
+#  Tomcat / Server
+# ============================
+logs/
+work/
+temp/
+*.war
+*.ear
+
+# ============================
+#  IntelliJ IDEA
+# ============================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ============================
+#  Eclipse / STS
+# ============================
+.project
+.classpath
+.settings/
+bin/
+
+# ============================
+#  Node / Frontend (如果以后加前端)
+# ============================
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+
+# ============================
+#  OS temporary files
+# ============================
+*.swp
+*.swo
+*.orig
+*.rej
+
+# ============================
+#  Database
+# ============================
+*.db
+*.sqlite
+*.mv.db
+*.h2.db
+
+# ============================
+#  Sensitive files
+# ============================
+*.env
+*.secret
+*.key
+*.pem
